@@ -1,0 +1,167 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+    background: #0F172A;
+    color: #F1F5F9;
+}
+
+/* NAVBAR */
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 50px;
+    background: #1E293B;
+}
+
+.logo {
+    color: #6C63FF;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+}
+
+nav ul li {
+    margin: 0 12px;
+}
+
+nav ul li a {
+    color: #F1F5F9;
+    text-decoration: none;
+}
+
+nav ul li a:hover {
+    color: #6C63FF;
+}
+
+/* HERO */
+.hero {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 80px;
+}
+
+.hero h1 {
+    font-size: 42px;
+}
+
+.hero span {
+    color: #6C63FF;
+}
+
+.hero img {
+    width: 260px;
+    border-radius: 15px;
+}
+
+/* SECTION */
+section {
+    padding: 70px;
+    text-align: center;
+}
+
+/* CARDS */
+.card {
+    background: #1E293B;
+    padding: 20px;
+    margin: 15px;
+    display: inline-block;
+    border-radius: 12px;
+    width: 260px;
+}
+
+.card:hover {
+    box-shadow: 0 0 12px #6C63FF;
+}
+
+/* SKILLS */
+.skills {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+}
+
+/* GALLERY */
+.gallery img {
+    width: 220px;
+    margin: 10px;
+    border-radius: 10px;
+}
+
+/* LINKS */
+a {
+    color: #22C55E;
+}
+/* CV LAYOUT */
+.cv-container {
+    display: flex;
+    margin: 50px;
+    background: #1E293B;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+/* LEFT SIDE */
+.cv-left {
+    width: 30%;
+    background: #0EA5E9;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+.cv-left img {
+    width: 120px;
+    border-radius: 50%;
+    margin-bottom: 15px;
+}
+
+.cv-left h3 {
+    margin-top: 20px;
+}
+
+/* SKILLS */
+.skill {
+    text-align: left;
+    margin: 10px 0;
+}
+
+.bar {
+    background: rgba(255,255,255,0.3);
+    height: 6px;
+    border-radius: 5px;
+}
+
+.bar div {
+    background: white;
+    height: 6px;
+    border-radius: 5px;
+}
+
+/* RIGHT SIDE */
+.cv-right {
+    width: 70%;
+    padding: 30px;
+}
+
+.cv-right h2 {
+    margin-top: 20px;
+    color: #6C63FF;
+}
+
+/* TIMELINE */
+.timeline .item {
+    margin: 15px 0;
+    padding-left: 10px;
+    border-left: 3px solid #6C63FF;
+}
